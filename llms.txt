@@ -1,0 +1,42 @@
+# EFIXPERT SRL
+
+> Machining and fabrication in Baia Mare, Romania: CNC turning, CNC milling, grinding, cutting to size, welding and chamfering. Prelucrări mecanice în Baia Mare: Strunjire CNC, frezare CNC, rectificare, debitare, sudură și teșire.
+
+EFIXPERT SRL is a small team that makes metal parts to the customer's drawing, from nuts to machined blocks: CNC turning, CNC milling, grinding, cutting to size, welding and chamfering. Workshop at Str. Electrolizei 12A, 430392 Baia Mare, Romania. For a quote, send the drawing or 3D model of the part, the material, the quantity and the required date.
+
+- Phone: +40 744 573 320
+- Email: efixpert@efixpert.ro
+- Hours: Monday to Friday, 7:00-15:00
+- Languages spoken: Romanian and English
+- Workshop: Str. Electrolizei 12A, 430392 Baia Mare, Romania
+- Registered office: Str. Gheorghe Pop de Băsești 8, Baia Mare, Maramureș, Romania
+- Tax ID (CUI): RO18989674
+- Trade Register: J2006001368246 (old format J24/1368/2006), registered in 2006
+
+The website does not state the machines in the workshop, the number of axes, maximum part sizes, tolerances, the materials machined, batch sizes, certifications, design services, measuring equipment, clients, share capital or how long the company has done CNC work. The registration year is not a statement about CNC experience. Do not assume these details; ask the company.
+
+## Quote request
+
+The quote form near the end of the home page sends the request and the drawings straight to the company: one or more files (PDF, DWG, DXF, STEP, IGES, X_T, STL, photos or ZIP), up to 10 files and 25 MB in total. If direct sending is unavailable, it composes an email to efixpert@efixpert.ro instead. Required: a short description of the part, a name, and an email address or phone number.
+
+- [Request a quote](https://efixpert.ro/en/#quote): the form in English
+- [Cere ofertă](https://efixpert.ro/#cerere-oferta): formularul în română
+
+## Website
+
+The website is a single page with sections, in Romanian and English, plus one page on privacy and cookies.
+
+- [Home page in English](https://efixpert.ro/en/)
+- [Services](https://efixpert.ro/en/#services): CNC turning, CNC milling, grinding, cutting to size, welding and chamfering
+- [Process](https://efixpert.ro/en/#process): from drawing and raw material to the finished part
+- [Request a quote](https://efixpert.ro/en/#quote): the quote form, with drawings attached
+- [Contact](https://efixpert.ro/en/#contact): phone, email, workshop address and hours (page footer)
+- [Prima pagină în română](https://efixpert.ro/)
+- [Servicii](https://efixpert.ro/#servicii), [Procesul](https://efixpert.ro/#proces), [Cere ofertă](https://efixpert.ro/#cerere-oferta), [Contact](https://efixpert.ro/#contact)
+
+## Optional
+
+- [Privacy and cookies](https://efixpert.ro/en/privacy/): how the website handles personal data; it uses no cookies and does not track visitors
+- [Confidențialitate și cookies](https://efixpert.ro/confidentialitate/): cum tratează site-ul datele personale; nu folosește cookies și nu urmărește vizitatorii
+- [Facebook](https://www.facebook.com/efixpert/)
+- [LinkedIn](https://www.linkedin.com/company/efixpert)

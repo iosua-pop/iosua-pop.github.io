@@ -1,0 +1,3 @@
+# Demo nepublicat: nu se indexează nimic.
+User-agent: *
+Disallow: /
